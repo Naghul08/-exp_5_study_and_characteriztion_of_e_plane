@@ -55,7 +55,7 @@ The two main-guide arms are symmetrical with respect to the auxiliary arm. If po
 
 ## Observation
 
-*(Include your own table relevant to the experiment.)*
+<img width="1717" height="995" alt="E plane" src="https://github.com/user-attachments/assets/2728b26a-2999-4374-885d-b11cdb925f1f" />
 
 
 ---
